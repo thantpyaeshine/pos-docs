@@ -64,3 +64,9 @@
 - Provide a responsive interface for mobile-targeted use and different screen sizes.
 - Provide clear error messages, contextual help, and tooltips.
 - Minimize steps for common tasks such as processing sales, finding items, and updating inventory.
+
+## Export
+
+- Allow users to export sales, inventory, customer, and supplier data in common formats such as CSV and PDF.
+- Support exporting filtered and customized reports.
+- Ensure exported data maintains proper formatting and includes relevant metadata.
